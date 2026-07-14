@@ -1,0 +1,23 @@
+| Thành phần             | Công nghệ đề xuất                                 | Lý do lựa chọn                                                                          |
+| ---------------------- | ------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Ngôn ngữ Backend       | Java 21                                           | Hiệu năng cao, ổn định, phổ biến trong lĩnh vực ngân hàng.                              |
+| Framework Backend      | Spring Boot 3 + Spring Security + Spring Data JPA | Phát triển nhanh, hỗ trợ Transaction (ACID), bảo mật tốt, dễ mở rộng Microservices.     |
+| Frontend Web           | React + TypeScript                                | Hiệu năng tốt, component-based, dễ bảo trì.                                             |
+| Mobile                 | Flutter                                           | Một codebase cho Android và iOS, phát triển nhanh.                                      |
+| Database               | PostgreSQL                                        | Hỗ trợ ACID, MVCC, Transaction mạnh, phù hợp giao dịch tài chính cần Consistency.       |
+| ORM                    | Hibernate / Spring Data JPA                       | Giảm lượng SQL thủ công, quản lý transaction hiệu quả.                                  |
+| Cache                  | Redis                                             | Lưu Session, OTP, Cache dữ liệu, tăng tốc truy vấn.                                     |
+| Message Queue          | Apache Kafka                                      | Xử lý Event Streaming, Transaction Event, Fraud Detection theo thời gian thực.          |
+| Fraud Detection        | Kafka + Rule Engine (Drools)                      | Phân tích hành vi bất thường (đăng nhập vị trí mới, giao dịch lớn) theo thời gian thực. |
+| Real-time Notification | WebSocket                                         | Đẩy cảnh báo gian lận ngay lập tức đến ứng dụng người dùng.                             |
+| Authentication         | JWT + Refresh Token                               | Stateless, bảo mật cao, phù hợp Mobile/Web.                                             |
+| Authorization          | Spring Security RBAC                              | Phân quyền Khách hàng, Doanh nghiệp, Giao dịch viên.                                    |
+| API Gateway            | Spring Cloud Gateway                              | Định tuyến request, Authentication, Rate Limiting.                                      |
+| Service Discovery      | Eureka Server                                     | Quản lý và tìm kiếm các Microservices.                                                  |
+| Object Storage         | MinIO (hoặc AWS S3)                               | Lưu CCCD, ảnh KYC, chứng từ giao dịch.                                                  |
+| Logging                | ELK Stack (Elasticsearch + Logstash + Kibana)     | Thu thập và phân tích log tập trung.                                                    |
+| Monitoring             | Prometheus + Grafana                              | Giám sát CPU, RAM, Database, Kafka và các Service.                                      |
+| Container              | Docker                                            | Đóng gói ứng dụng, dễ triển khai.                                                       |
+| Orchestration          | Kubernetes                                        | Tự động mở rộng và quản lý các container.                                               |
+| CI/CD                  | GitHub Actions hoặc Jenkins                       | Tự động Build, Test, Deploy.                                                            |
+| Cloud                  | AWS / Azure                                       | Đảm bảo khả năng mở rộng, độ sẵn sàng cao và sao lưu dữ liệu.                           |
